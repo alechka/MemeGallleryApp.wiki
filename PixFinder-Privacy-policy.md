@@ -3,7 +3,7 @@
 **Last Updated: 19/06/2026**
 
 ## 1. Introduction
-This Privacy Policy (“Policy”) explains how **Meme Gallery** (“the Application,” “we,” “us,” or “our”) handles information in connection with your use of the Application. We are committed to protecting your privacy and ensuring transparency regarding our data practices.
+This Privacy Policy (“Policy”) explains how **PixFinder** (“the Application,” “we,” “us,” or “our”) handles information in connection with your use of the Application. We are committed to protecting your privacy and ensuring transparency regarding our data practices.
 
 By installing or using the Application, you acknowledge that you have read and understood this Policy.
 
