@@ -1,3 +1,14 @@
+## version 1.1.0
+### Features
+* Rebranding
+* WebP Support
+* Greatly improved OCR Text scanning speed, especially for multilanguage systems
+### Fixes:
+* Fixed OCR text scan for grayscale images
+* Fixed cancellation button placement for long file names
+* Fixed back button and navigation menu synchronisation
+
+
 ## version 1.0.0
 ### Features
 * Animated GIF support
