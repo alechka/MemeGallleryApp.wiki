@@ -1,3 +1,11 @@
+## version 1.2.1
+### Features
+* Going back and forward using mouse buttons
+* Thumbnail placeholders on huge folders
+### Fixes:
+* Fixed sporadic crashes on pages with huge amount of images
+* Fixed crashes on going back and forward between folders with huge amount of images
+
 ## version 1.1.0
 ### Features
 * Rebranding
