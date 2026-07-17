@@ -1,3 +1,13 @@
+## version 1.3
+### Features
+* Automatic crash reports sending with explicit user consent
+### Fixes:
+* Fixed file deletion
+* Fixed crash on file opening if file not found / accessible
+* Fixed crash on file deletion if file not fount / accessible
+* Fixed crash on file copy if file not fount / accessible
+
+
 ## version 1.2.1
 ### Features
 * Going back and forward using mouse buttons
