@@ -1,3 +1,18 @@
+## version 1.6
+### Features
+* Context menu for inner folders
+### Fixes:
+* Manual sync for folder syncs only selected folder
+
+## version 1.5.1
+### Features
+* Find similar images
+* Keyboard support for images browsing
+* Smoother scroll on larger folders
+### Fixes:
+* Fixed crashes on large folders 
+
+
 ## version 1.3
 ### Features
 * Automatic crash reports sending with explicit user consent
