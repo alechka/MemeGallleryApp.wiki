@@ -1,3 +1,16 @@
+## Version 1.7.1
+### Fixes:
+Fixed crash on folder deletion
+Fixed thumbnail creation for with broken images
+
+
+## Version 1.7
+### Features
+Added hotkey (Ctrl+F) to access search box
+Added "Open with... " option to select program to open file
+Restore view position when going back and forward 
+Enhanced context menu for images in grid 
+
 ## version 1.6
 ### Features
 * Context menu for inner folders
@@ -12,7 +25,6 @@
 ### Fixes:
 * Fixed crashes on large folders 
 
-
 ## version 1.3
 ### Features
 * Automatic crash reports sending with explicit user consent
@@ -21,7 +33,6 @@
 * Fixed crash on file opening if file not found / accessible
 * Fixed crash on file deletion if file not fount / accessible
 * Fixed crash on file copy if file not fount / accessible
-
 
 ## version 1.2.1
 ### Features
@@ -41,7 +52,6 @@
 * Fixed cancellation button placement for long file names
 * Fixed back button and navigation menu synchronisation
 
-
 ## version 1.0.0
 ### Features
 * Animated GIF support
@@ -51,7 +61,6 @@
 ### Fixes:
 * Multiple application instances could lead to indexing error
 * Image deleted from disk didn't remove from recent images until reload
-
 
 ## version 0.8.14
 ### Features
