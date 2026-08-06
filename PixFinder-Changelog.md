@@ -1,15 +1,15 @@
 ## Version 1.7.1
 ### Fixes:
-Fixed crash on folder deletion
-Fixed thumbnail creation for folders with broken images
+* Fixed crash on folder deletion
+* Fixed thumbnail creation for folders with broken images
 
 
 ## Version 1.7
 ### Features
-Added hotkey (Ctrl+F) to access search box
-Added "Open with... " option to select program to open file
-Restore view position when going back and forward 
-Enhanced context menu for images in grid 
+* Added hotkey (Ctrl+F) to access search box
+* Added "Open with... " option to select program to open file
+* Restore view position when going back and forward 
+* Enhanced context menu for images in grid 
 
 ## version 1.6
 ### Features
