@@ -1,10 +1,10 @@
-## Version 1.7.1
+## version 1.7.1
 ### Fixes:
 * Fixed crash on folder deletion
 * Fixed thumbnail creation for folders with broken images
 
 
-## Version 1.7
+## version 1.7
 ### Features
 * Added hotkey (Ctrl+F) to access search box
 * Added "Open with... " option to select program to open file
