@@ -1,7 +1,7 @@
 ## Version 1.7.1
 ### Fixes:
 Fixed crash on folder deletion
-Fixed thumbnail creation for with broken images
+Fixed thumbnail creation for folders with broken images
 
 
 ## Version 1.7
