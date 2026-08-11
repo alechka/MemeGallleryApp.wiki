@@ -1,3 +1,7 @@
+## Version 1.7.3
+### Fixes:
+* Fixed rotation and mirroring
+
 ## version 1.7.1
 ### Fixes:
 * Fixed crash on folder deletion
