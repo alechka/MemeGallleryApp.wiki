@@ -1,3 +1,7 @@
+## version 2.0
+### Features
+New Detail View - click any thumbnail to see a full-size photo
+
 ## version 1.7.3
 ### Fixes:
 * Fixed rotation and mirroring
