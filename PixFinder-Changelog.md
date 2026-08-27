@@ -1,3 +1,24 @@
+## version 2.2
+Zoom with mouse, touchscreen and touchpad in photo detail view
+Expanded "Recent" section with more photos
+Larger search panel
+New "Fit to screen" feature in detail view
+View photos in original size
+Redesigned status bar in detail view
+Removed limits on the number of photos shown from a single folder
+### Fixes:
+Search bar for high‑density (retina) displays
+
+## version 2.1.1
+### Fixes:
+Fixed context menu for details view
+
+## version 2.1
+### Features
+Major performance optimization when scrolling large folders
+Reduced memory usage
+File information in detail view
+
 ## version 2.0
 ### Features
 New Detail View - click any thumbnail to see a full-size photo
